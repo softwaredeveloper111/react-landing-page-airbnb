@@ -1,0 +1,81 @@
+.nav{
+   width: 100%;
+   padding: 30px 40px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+
+}
+
+.leftnav{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navIcon{
+  width: 35px;
+  object-fit: cover;
+}
+
+.navTitle{
+  color: #FF385C;
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.middlenav{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+ 
+}
+
+.middlenavContent{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.middlenavContent>img{
+  width: 45px;
+}
+
+.middlenavContent>span{
+  font-weight: 500;
+  font-size: 1rem;
+  color: rgba(0, 0, 0, 0.712);
+}
+
+.rightnav{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.rightnav span:nth-child(1){
+  font-weight: 500;
+}
+
+
+.rightnav span:nth-child(2){
+  background-color: gainsboro;
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.rightnav span:nth-child(3){
+  background-color: gainsboro;
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

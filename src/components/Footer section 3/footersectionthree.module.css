@@ -1,0 +1,32 @@
+.footersectionthree{
+  width: 100%;
+  padding: 90px 0;
+  padding-bottom: 20px;
+}
+
+.innercontainer{
+  width: 70%;
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+.content{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+}
+
+
+
+.content>span{
+
+  color: rgba(32, 31, 31, 0.911);
+}
+
+.content>span:nth-child(1){
+  font-weight: 500;
+  color: black;
+}
+

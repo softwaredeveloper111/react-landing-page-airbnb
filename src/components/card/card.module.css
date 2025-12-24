@@ -1,0 +1,86 @@
+
+
+.card{
+  height: 400px;
+  width: 300px;
+  border-radius: 15px;
+  overflow: hidden; 
+
+}
+
+
+
+
+.imagecontainer{
+width: 100%;
+height: 300px;
+ position: relative;
+  border-radius: 15px;
+}
+
+.imagecontainer>img{
+  height: 100%;
+  border-radius: 15px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+.cardNav{
+  width: 100%;
+  display: flex;
+  position: absolute;
+  top: 0px;
+  left: 0;
+  padding: 15px;
+}
+
+.leftcardnav{
+  width: 50%;
+  text-align: left;
+}
+
+.leftcardnav>span{
+  padding: 8px 10px;
+  border-radius: 32px;
+  background-color: gainsboro;
+  font-size: .8rem;
+  font-weight: 500;
+}
+
+
+.rightcardnav{
+  width: 50%;
+  text-align: right;
+}
+
+
+.rightcardnav>span>i{
+color: white;
+font-size: 1.5rem;
+
+}
+
+
+.cardfooter{
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin-top: 6px;
+}
+
+.cardfooter>span{
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.856);
+}
+
+.cardfooter>div{
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  font-size: 14px;
+  color: rgb(139, 129, 129);
+
+}

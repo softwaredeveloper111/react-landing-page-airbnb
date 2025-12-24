@@ -1,0 +1,78 @@
+
+.lowernav{
+  margin: auto;
+  max-width: 50%;
+  height: 70px;
+  background-color:#FFFFFF;
+  border-radius: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  box-shadow: 1px 1px 6px inset rgba(175, 173, 173, 0.37),1px 1px 6px  rgba(0, 0, 0, 0.37);
+  
+}
+
+.section1,.section2,.section3{
+  height: 100%;
+  width: 33%;
+  border-radius: 32px;
+  display: flex;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 10px;
+  gap: 30px;
+  transition: background-color 0.3s linear;
+}
+
+.section1:hover,.section2:hover,.section3:hover{
+  background-color: gainsboro;  
+cursor: pointer;
+
+}
+
+
+.section{
+  display: flex;
+  flex-direction:column ;
+}
+
+
+.sectionThree{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+.sectionThree>span{
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FF385C;
+}
+
+.sectionThree>span>i{
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.section>span:nth-child(2),.sectionThree>span:nth-child(2){
+  color: rgba(17, 17, 17, 0.719);
+}
+.section>span:nth-child(1),.sectionThree>span:nth-child(1){
+  font-size: .8rem;
+}
+
+
+.divider{
+  width: 1px;
+  height: 50%;
+  background-color: rgba(172, 164, 164, 0.541);
+}

@@ -1,0 +1,58 @@
+.heroHeader{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.leftHeroHeader{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.leftHeroHeader>h3{
+  font-weight: 500;
+  font-size: 1.3rem;
+}
+
+.leftHeroHeader>span{
+  height: 30px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #EBEBEB;
+  border-radius: 50%;
+}
+
+.leftHeroHeader>span>i{
+  font-weight: 500;
+}
+
+
+.rightHeroHeader{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rightHeroHeader>span{
+   height: 30px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #EBEBEB;
+  border-radius: 50%;
+}
+
+.rightHeroHeader>span>i{
+  font-size: 20px;
+}
+
+
+.rightHeroHeader>span:nth-child(1){
+  opacity: .3;
+}

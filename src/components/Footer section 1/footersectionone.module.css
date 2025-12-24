@@ -1,0 +1,36 @@
+.footersectionone{
+  width: 100%;
+}
+
+.footersectionone>h3{
+  font-weight: 500;
+  font-size: 1.39rem;
+  color: rgba(0, 0, 0, 0.87);
+}
+
+.navlinkcontainer{
+  width: 100%;
+  display: flex;
+  gap: 15px;
+  margin-top: 18px;
+}
+
+
+.navlinkcontainer>span{
+  color:rgba(56, 54, 54, 0.836);
+  font-weight: 500;
+  font-size: 15px;
+}
+
+
+.navlinkcontainer>span:nth-child(1){
+  color: black;
+  border-bottom: 1px solid black;
+  padding-bottom: 15px;
+}
+
+.divider{
+  width: 100%;
+  background-color: rgba(37, 36, 36, 0.712);
+  height: 1px;
+}
